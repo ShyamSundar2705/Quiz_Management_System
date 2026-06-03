@@ -1,0 +1,13 @@
+body
+{
+    background-color:#e9ecef;
+    font-family:Arial;
+}
+
+.container
+{
+    background:white;
+    padding:20px;
+    margin-top:30px;
+    border-radius:5px;
+}
